@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Adjustable aluminum laptop stand">
+  <rect width="400" height="300" fill="#ecfeff"/>
+  <circle cx="200" cy="152" r="106" fill="#a5f3fc" opacity="0.5"/>
+  <line x1="110" y1="228" x2="290" y2="228" stroke="#0f172a" stroke-width="12" stroke-linecap="round"/>
+  <line x1="210" y1="226" x2="156" y2="148" stroke="#475569" stroke-width="14" stroke-linecap="round"/>
+  <line x1="116" y1="168" x2="278" y2="96" stroke="#0891b2" stroke-width="16" stroke-linecap="round"/>
+  <line x1="278" y1="96" x2="296" y2="112" stroke="#0f172a" stroke-width="8" stroke-linecap="round"/>
+</svg>

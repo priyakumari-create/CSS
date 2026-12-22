@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Pastel over-ear studio headphones">
+  <rect width="400" height="300" fill="#fefce8"/>
+  <circle cx="200" cy="150" r="106" fill="#fde68a" opacity="0.5"/>
+  <path d="M126 168 C126 92, 274 92, 274 168" fill="none" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <rect x="102" y="146" width="46" height="84" rx="22" fill="#0d9488"/>
+  <rect x="252" y="146" width="46" height="84" rx="22" fill="#0d9488"/>
+  <rect x="132" y="154" width="16" height="68" rx="8" fill="#134e4a"/>
+  <rect x="252" y="154" width="16" height="68" rx="8" fill="#134e4a"/>
+</svg>

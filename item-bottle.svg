@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Insulated stainless steel water bottle">
+  <rect width="400" height="300" fill="#fff7ed"/>
+  <circle cx="200" cy="152" r="106" fill="#fed7aa" opacity="0.55"/>
+  <rect x="176" y="48" width="48" height="28" rx="8" fill="#1e293b"/>
+  <rect x="158" y="76" width="84" height="168" rx="28" fill="#ea580c"/>
+  <rect x="158" y="138" width="84" height="44" fill="#ffedd5" opacity="0.9"/>
+  <circle cx="200" cy="160" r="10" fill="#0f766e"/>
+</svg>

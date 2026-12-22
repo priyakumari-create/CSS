@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive Atelier Gear product showcase styled with an external CSS stylesheet.">
+  <title>Atelier Gear | Product Showcase</title>
+  <link rel="stylesheet" href="css/practical3.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">AG</span>
+        <h1>Atelier Gear</h1>
+      </div>
+      <nav aria-label="Store navigation">
+        <ul class="nav-list">
+          <li><a href="#products">Catalog</a></li>
+          <li><a href="#promises">Promises</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Thoughtful Everyday Essentials</p>
+      <h2>Style &amp; Comfort for Your Study Space</h2>
+      <p class="hero-subtitle">
+        Curated minimalist stationery, desk gear, and lifestyle accessories crafted for focused days.
+      </p>
+    </div>
+  </section>
+
+  <main class="container" id="products">
+    <div class="section-heading">
+      <h2>Featured Collection</h2>
+      <p>6 curated items with special seasonal savings</p>
+    </div>
+
+    <section class="product-grid" aria-label="Product catalog">
+      <article class="product-card">
+        <div class="product-media">
+          <span class="badge badge-sale">SALE -20%</span>
+          <img src="images/item-mug.svg" alt="Coral ceramic desk mug on matching saucer" width="400" height="300">
+        </div>
+        <div class="product-body">
+          <p class="product-category">Deskware</p>
+          <h3 class="product-title">Coral Ceramic Studio Mug</h3>
+          <p class="product-desc">Matte glazed 320ml ceramic mug with comfortable curved handle and matching coaster saucer.</p>
+          <div class="product-footer">
+            <div class="price-group">
+              <span class="price-current">&#8377;479</span>
+              <span class="price-old">&#8377;599</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <span class="badge badge-new">NEW</span>
+          <img src="images/item-notebook.svg" alt="Teal hardcover study notebook with yellow pen" width="400" height="300">
+        </div>
+        <div class="product-body">
+          <p class="product-category">Stationery</p>
+          <h3 class="product-title">CalmNote Hardcover Journal</h3>
+          <p class="product-desc">180 lay-flat dotted pages of thick 120gsm paper paired with a smooth brass-tip gel pen.</p>
+          <div class="product-footer">
+            <div class="price-group">
+              <span class="price-current">&#8377;549</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <span class="badge badge-hot">POPULAR</span>
+          <img src="images/item-headphones.svg" alt="Teal over-ear wireless studio headphones" width="400" height="300">
+        </div>
+        <div class="product-body">
+          <p class="product-category">Audio</p>
+          <h3 class="product-title">CloudBeat Wireless Headphones</h3>
+          <p class="product-desc">Lightweight over-ear comfort with balanced bass, built-in mic, and 36 hours of battery life.</p>
+          <div class="product-footer">
+            <div class="price-group">
+              <span class="price-current">&#8377;2,799</span>
+              <span class="price-old">&#8377;3,499</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <span class="badge badge-sale">SALE -15%</span>
+          <img src="images/item-tote.svg" alt="Lavender canvas tote bag with minimalist sun motif" width="400" height="300">
+        </div>
+        <div class="product-body">
+          <p class="product-category">Carry</p>
+          <h3 class="product-title">Everyday Canvas Tote Bag</h3>
+          <p class="product-desc">Heavyweight cotton tote with inner laptop pocket and reinforced straps for books and gear.</p>
+          <div class="product-footer">
+            <div class="price-group">
+              <span class="price-current">&#8377;679</span>
+              <span class="price-old">&#8377;799</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <img src="images/item-stand.svg" alt="Adjustable teal aluminum laptop riser stand" width="400" height="300">
+        </div>
+        <div class="product-body">
+          <p class="product-category">Workspace</p>
+          <h3 class="product-title">ErgoLift Laptop Stand</h3>
+          <p class="product-desc">Foldable anodized aluminum riser offering eye-level ergonomics and improved airflow.</p>
+          <div class="product-footer">
+            <div class="price-group">
+              <span class="price-current">&#8377;1,299</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <span class="badge badge-new">SAVE &#8377;250</span>
+          <img src="images/item-bottle.svg" alt="Insulated terracotta stainless steel water bottle" width="400" height="300">
+        </div>
+        <div class="product-body">
+          <p class="product-category">Lifestyle</p>
+          <h3 class="product-title">HydraKeep Thermal Flask</h3>
+          <p class="product-desc">Double-wall vacuum insulated 750ml bottle keeping drinks cold for 24h or warm for 12h.</p>
+          <div class="product-footer">
+            <div class="price-group">
+              <span class="price-current">&#8377;849</span>
+              <span class="price-old">&#8377;1,099</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="promises" id="promises">
+      <div class="promise-item">
+        <h3>Fast Shipping</h3>
+        <p>Complimentary delivery on every order above &#8377;799.</p>
+      </div>
+      <div class="promise-item">
+        <h3>Easy Returns</h3>
+        <p>Hassle-free 14-day return and exchange promise.</p>
+      </div>
+      <div class="promise-item">
+        <h3>Eco Packaging</h3>
+        <p>Plastic-free recyclable packaging on every shipment.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Atelier Gear | Designed by Priya Kumari (ERP: RU-26-00135)</p>
+    </div>
+  </footer>
+</body>
+</html>
